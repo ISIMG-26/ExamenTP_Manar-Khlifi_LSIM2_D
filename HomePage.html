@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPetsie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style1.css">
+    <link rel="icon" type="image/x-icon" href="Logo-removebg-preview.png">
+</head>
+
+<body>
+    <header>
+        <img src="Logo.png" alt="logo" style="height: 250px;">
+        <button id="loginBtn">Sign Up</button>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <img src="background2.jpg" alt="background">
+
+            <div class="hero-overlay">
+                <h2>Find your new Bestie with Petsie and Adopt a Pet.</h2>
+
+                <div class="container">
+                    <div class="card"><a href="pets.php?species=cat"><i class="fa-solid fa-cat"></i><br>Cats</a></div>
+                    <div class="card"><a href="pets.php?species=dog"><i class="fa-solid fa-dog"></i><br>Dogs</a></div>
+                    <div class="card"><a href="pets.php?species=bird"><i class="fa-solid fa-crow"></i><br>Birds</a></div>
+                    <div class="card"><a href="pets.php?species=fish"><i class="fa-solid fa-fish"></i><br>Fish</a></div>
+                    <div class="card"><a href="pets.php?species=other"><i class="fa-solid fa-paw"></i><br>Others</a></div>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h3>Welcome to MyPetsie </h3>
+                <p>Find your new bestie and give a pet a loving home.</p>
+                <img src="catk.jpg" alt="catk" style="height: 300px; width: 320px; border-radius: 10px;"><br><br><br>
+               <div class="modal-buttons">
+  <button id="sign" onclick="window.location.href='signup.html'">Sign Up</button>
+  <button id="login" onclick="window.location.href='login.html'">Log In</button>
+</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyPetsie by Manar Khelifi</p>
+        <a href="https://www.youtube.com"> <i class="fa-brands fa-youtube"> </i></a>
+        <a href="https://instagram.com"><i class="fa-brands fa-instagram"></i> </a>
+        <a href="https://www.facebook.com"><i class="fa-brands fa-facebook"></i> </a>
+        <a href="https://x.com"><i class="fa-brands fa-twitter"></i> </a>
+    </footer>
+
+    <script src="homepage.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #f0ecf8;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #7b35f0, #9f63ff);
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 0;
+}
+
+.sidebar-logo {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: 0.02em;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+/* ── Main content ── */
+.main {
+  margin-left: 220px;
+  flex: 1;
+  padding: 30px 40px;
+}
+
+/* ── Topbar ── */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+
+.topbar span {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* ── Stat cards ── */
+.stats {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1;
+  min-width: 180px;
+  box-shadow: 0 4px 16px rgba(140, 77, 255, 0.08);
+}
+
+.stat-card i {
+  font-size: 2rem;
+  color: #8c4dff;
+  background: #f0ecf8;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.stat-card.green i {
+  color: #4caf7d;
+  background: #edfaf3;
+}
+
+.stat-card.purple i {
+  color: #7b35f0;
+  background: #ede0ff;
+}
+
+.stat-card h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+
+.stat-card p {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+/* ── Tables layout ── */
+.tables {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.table-box {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(140, 77, 255, 0.08);
+  flex: 1;
+  min-width: 300px;
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.table-header h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+
+.table-header a {
+  color: #8c4dff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 0.8rem;
+  color: #aaa;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0ecf8;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 12px;
+  font-size: 0.88rem;
+  color: #444;
+  border-bottom: 1px solid #f8f6ff;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Badges ── */
+.badge {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.badge.available {
+  background: #edfaf3;
+  color: #2e7d5e;
+}
+
+.badge.adopted {
+  background: #ede0ff;
+  color: #7b35f0;
+}
+
+.badge.pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.badge.admin {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+/* ── Forms ── */
+.form-box {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(140, 77, 255, 0.08);
+  margin-bottom: 28px;
+}
+
+.form-box h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 160px;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 14px;
+  border: 2px solid #e8e0f7;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  color: #333;
+  background: #faf8ff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #8c4dff;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* ── Buttons ── */
+.btn-purple {
+  background: linear-gradient(135deg, #8c4dff, #b07fff);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(140, 77, 255, 0.3);
+  transition: transform 0.2s;
+}
+
+.btn-purple:hover {
+  transform: translateY(-2px);
+}
+
+.btn-cancel {
+  color: #888;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-left: 12px;
+}
+
+.btn-cancel:hover {
+  color: #333;
+}
+
+.btn-edit {
+  background: #ede0ff;
+  color: #7b35f0;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.btn-edit:hover {
+  background: #d9c4ff;
+}
+
+.btn-delete {
+  background: #fde8e8;
+  color: #e05555;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #f5c6c6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* ── Hidden utility ── */
+.hidden {
+  display: none;
+}

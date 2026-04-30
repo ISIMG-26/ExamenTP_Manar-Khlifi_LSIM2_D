@@ -1,0 +1,308 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0ecf8;
+  font-family: 'Nunito', sans-serif;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  background: white;
+  box-shadow: 0 2px 12px rgba(140, 77, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: 120px;
+}
+
+header select {
+  padding: 10px 16px;
+  border: 2px solid #e0d4f7;
+  border-radius: 10px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #444;
+  background: #faf8ff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+header select:focus {
+  border-color: #8c4dff;
+}
+
+#loginBtn {
+  background: linear-gradient(135deg, #8c4dff, #b07fff);
+  color: white;
+  width: 140px;
+  height: 46px;
+  border-radius: 12px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 14px rgba(140, 77, 255, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#loginBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(140, 77, 255, 0.45);
+}
+
+
+main {
+  position: relative;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+}
+
+.hero-section img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  background: linear-gradient(
+    to bottom,
+    rgba(60, 0, 120, 0.45),
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+.hero-overlay h2 {
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-align: center;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+  letter-spacing: 0.01em;
+  max-width: 700px;
+  line-height: 1.3;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  width: 110px;
+  border-radius: 16px;
+  padding: 18px 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2),
+              inset 0 1px 0 rgba(255,255,255,0.3);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: white;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.container i {
+  font-size: 52px;
+  color: white;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.3));
+}
+
+.container a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 8px;
+  letter-spacing: 0.03em;
+}
+
+/* ── Footer ── */
+footer {
+  background: linear-gradient(135deg, #7b35f0, #9f63ff);
+  padding: 18px 40px;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #f0f0f0;
+  font-weight: 700;
+  gap: 16px;
+  margin-top: 0;
+  box-shadow: 0 -4px 16px rgba(140, 77, 255, 0.2);
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.3rem;
+  transition: transform 0.2s, opacity 0.2s;
+  opacity: 0.85;
+}
+
+footer a:hover {
+  transform: translateY(-3px);
+  opacity: 1;
+}
+
+/* ── Modal ── */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(30, 0, 60, 0.45);
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  background: white;
+  padding: 50px 36px 40px;
+  width: 380px;
+  height: 100%;
+  border-radius: 20px 0 0 20px;
+  text-align: center;
+  box-shadow: -12px 0 40px rgba(140, 77, 255, 0.2);
+  position: fixed;
+  top: 0;
+  right: 0;
+  animation: slideFromRight 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  overflow-y: auto;
+}
+
+@keyframes slideFromRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+.modal-content h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.modal-content p {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.modal-content textarea {
+  width: 100%;
+  height: 110px;
+  padding: 14px;
+  border: 2px solid #e8e0f7;
+  border-radius: 12px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.9rem;
+  resize: none;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  margin-bottom: 20px;
+  color: #333;
+  background: #faf8ff;
+}
+
+.modal-content textarea:focus {
+  border-color: #8c4dff;
+  box-shadow: 0 0 0 3px rgba(140, 77, 255, 0.12);
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 13px 0;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#sign {
+  background: linear-gradient(135deg, #8c4dff, #b07fff);
+  color: white;
+  box-shadow: 0 4px 14px rgba(140, 77, 255, 0.35);
+}
+
+#sign:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(140, 77, 255, 0.45);
+}
+
+#login {
+  background-color: #f0ecf8;
+  color: #7b35f0;
+  border: 2px solid #ddd4f7;
+}
+
+#login:hover {
+  transform: translateY(-2px);
+  background-color: #e8e0f7;
+}
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.close:hover {
+  color: #8c4dff;
+}
